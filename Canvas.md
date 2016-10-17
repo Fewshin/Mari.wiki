@@ -1,5 +1,3 @@
-Before I start there is a branch without canvas stuff on it if you want to just have the bot without installing canvas. 
-
 Now for installing node-canvas. This is a very difficult process. 
 
 Instructions can be found here: https://github.com/Automattic/node-canvas/wiki/Installation---Windows
